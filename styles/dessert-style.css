@@ -162,7 +162,13 @@ main .menu {
 
 .tab-coffee {
   width: 115px;
-  background-image: url("../images/tab-coffee-active.svg");
+  background-image: url("../images/tab-coffee.svg");
+}
+
+@media (hover: hover) {
+  .tab-coffee:hover {
+    background-image: url("../images/tab-coffee-active.svg");
+  }
 }
 
 .tab-tea {
@@ -179,14 +185,8 @@ main .menu {
 
 .tab-dessert {
   width: 124px;
-  background-image: url("../images/tab-dessert.svg");
+  background-image: url("../images/tab-dessert-active.svg");
   transition: background-image 1s;
-}
-
-@media (hover: hover) {
-  .tab-dessert:hover {
-    background-image: url("../images/tab-dessert-active.svg");
-  }
 }
 
 main h2 span {
@@ -206,6 +206,7 @@ main h2 span {
   width: 310px;
   border: 1px solid #c1b6ad;
   border-radius: 40px;
+  cursor: pointer;
 }
 
 .img {
@@ -225,35 +226,35 @@ main h2 span {
 }
 
 .item:nth-child(1) .img {
-  background-image: url("../images/coffee-1.jpg");
+  background-image: url("../images/dessert-1.jpg");
 }
 
 .item:nth-child(2) .img {
-  background-image: url("../images/coffee-2.jpg");
+  background-image: url("../images/dessert-2.jpg");
 }
 
 .item:nth-child(3) .img {
-  background-image: url("../images/coffee-3.jpg");
+  background-image: url("../images/dessert-3.jpg");
 }
 
 .item:nth-child(4) .img {
-  background-image: url("../images/coffee-4.jpg");
+  background-image: url("../images/dessert-4.jpg");
 }
 
 .item:nth-child(5) .img {
-  background-image: url("../images/coffee-5.jpg");
+  background-image: url("../images/dessert-5.jpg");
 }
 
 .item:nth-child(6) .img {
-  background-image: url("../images/coffee-6.jpg");
+  background-image: url("../images/dessert-6.jpg");
 }
 
 .item:nth-child(7) .img {
-  background-image: url("../images/coffee-7.jpg");
+  background-image: url("../images/dessert-7.jpg");
 }
 
 .item:nth-child(8) .img {
-  background-image: url("../images/coffee-8.jpg");
+  background-image: url("../images/dessert-8.jpg");
 }
 
 .content {
@@ -386,33 +387,33 @@ main h2 span {
   background-size: contain;
 }
 .s-200 {
-  background-image: url("../images/tab-s-200-active.svg");
-  width: 116px;
+  background-image: url("../images/tab-s-50-active.svg");
+  width: 97px;
 }
 
 .m-300 {
-  background-image: url("../images/tab-m-300.svg");
-  width: 116px;
+  background-image: url("../images/tab-m-100.svg");
+  width: 105px;
 }
 
 .l-400 {
-  background-image: url("../images/tab-l-400.svg");
-  width: 116px;
+  background-image: url("../images/tab-l-200.svg");
+  width: 108px;
 }
 
 .sugar {
-  background-image: url("../images/tab-sugar.svg");
-  width: 108px;
+  background-image: url("../images/tab-berries.svg");
+  width: 118px;
 }
 
 .cinnamon {
-  background-image: url("../images/tab-cinnamon.svg");
-  width: 141px;
+  background-image: url("../images/tab-nuts.svg");
+  width: 99px;
 }
 
 .syrup {
-  background-image: url("../images/tab-syrup.svg");
-  width: 108px;
+  background-image: url("../images/tab-jam.svg");
+  width: 95px;
 }
 
 .price {
@@ -457,9 +458,6 @@ main h2 span {
   font-weight: 600;
   line-height: 150%;
   cursor: pointer;
-}
-
-.active {
 }
 
 /* footer */

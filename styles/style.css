@@ -98,7 +98,7 @@ nav ul {
   position: absolute;
   top: 2px;
   right: 0;
-  background-image: url("images/coffee-cup.svg");
+  background-image: url("../images/coffee-cup.svg");
   background-repeat: no-repeat;
 }
 
@@ -135,14 +135,14 @@ nav ul {
   border: none;
   border-radius: 50%;
   background: #e1d4c9;
-  background-image: url(images/button-icon-burger.svg);
+  background-image: url(../images/button-icon-burger.svg);
   background-repeat: no-repeat;
   background-position: center;
   transition: background-image 0.5s;
 }
 
 .cancel {
-  background-image: url(images/button-icon-cancel.svg);
+  background-image: url(../images/button-icon-cancel.svg);
   transition: background-image 0.5s;
 }
 
@@ -158,7 +158,7 @@ nav ul {
   margin-top: 20px;
   padding: 100px;
   border-radius: 40px;
-  background-image: url("images/img-hero.jpg");
+  background-image: url("../images/img-hero.jpg");
   background-repeat: no-repeat;
   background-size: cover;
   background-position: 50% -4.65%;
@@ -234,7 +234,7 @@ video {
   }
 
   .coffee-content a:hover {
-    background-image: url("images/coffee-cup.svg");
+    background-image: url("../images/coffee-cup.svg");
     background-repeat: no-repeat;
     background-position: 65% 45%;
   }
@@ -289,25 +289,25 @@ video {
 }
 
 .arrow-left {
-  background-image: url(images/arrow-left.svg);
+  background-image: url(../images/arrow-left.svg);
   transition: 0.5s;
 }
 
 @media (hover: hover) {
   .arrow-left:hover {
-    background-image: url(images/arrow-left-active.svg);
+    background-image: url(../images/arrow-left-active.svg);
     background-color: #665f55;
   }
 }
 
 .arrow-right {
-  background-image: url(images/arrow-right.svg);
+  background-image: url(../images/arrow-right.svg);
   transition: 0.5s;
 }
 
 @media (hover: hover) {
   .arrow-right:hover {
-    background-image: url(images/arrow-right-active.svg);
+    background-image: url(../images/arrow-right-active.svg);
     background-color: #665f55;
   }
 }
@@ -422,19 +422,19 @@ video {
 }
 
 .pic1 {
-  background-image: url("images/about-1.jpg");
+  background-image: url("../images/about-1.jpg");
 }
 
 .pic2 {
-  background-image: url("images/about-2.jpg");
+  background-image: url("../images/about-2.jpg");
 }
 
 .pic3 {
-  background-image: url("images/about-3.jpg");
+  background-image: url("../images/about-3.jpg");
 }
 
 .pic4 {
-  background-image: url("images/about-4.jpg");
+  background-image: url("../images/about-4.jpg");
 }
 
 .pic1,
@@ -507,24 +507,24 @@ video {
 }
 
 .btn-app-store {
-  background-image: url("images/button-app-store.svg");
+  background-image: url("../images/button-app-store.svg");
   transition: background-image 1s;
 }
 
 @media (hover: hover) {
   .btn-app-store:hover {
-    background-image: url("images/button-app-store-hover.svg");
+    background-image: url("../images/button-app-store-hover.svg");
   }
 }
 
 .btn-google-play {
-  background-image: url("images/button-google-play.svg");
+  background-image: url("../images/button-google-play.svg");
   transition: background-image 1s;
 }
 
 @media (hover: hover) {
   .btn-google-play:hover {
-    background-image: url("images/button-google-play-hover.svg");
+    background-image: url("../images/button-google-play-hover.svg");
   }
 }
 
@@ -592,15 +592,15 @@ footer div h2 span {
 }
 
 .twitter {
-  background-image: url("images/twitter.svg");
+  background-image: url("../images/twitter.svg");
 }
 
 .instagram {
-  background-image: url("images/instagram.svg");
+  background-image: url("../images/instagram.svg");
 }
 
 .facebook {
-  background-image: url("images/facebook.svg");
+  background-image: url("../images/facebook.svg");
 }
 
 @media (hover: hover) {
@@ -609,15 +609,15 @@ footer div h2 span {
   }
 
   .twitter:hover {
-    background-image: url("images/twitter-active.svg");
+    background-image: url("../images/twitter-active.svg");
   }
 
   .instagram:hover {
-    background-image: url("images/instagram-active.svg");
+    background-image: url("../images/instagram-active.svg");
   }
 
   .facebook:hover {
-    background-image: url("images/facebook-active.svg");
+    background-image: url("../images/facebook-active.svg");
   }
 }
 
@@ -686,15 +686,15 @@ footer div h2 span {
 
 .contacts a:nth-child(2) {
   margin-top: 40px;
-  background-image: url("images/pin-alt.svg");
+  background-image: url("../images/pin-alt.svg");
 }
 
 .contacts a:nth-child(3) {
-  background-image: url("images/phone.svg");
+  background-image: url("../images/phone.svg");
 }
 
 .contacts p:nth-child(4) {
-  background-image: url("images/clock.svg");
+  background-image: url("../images/clock.svg");
 }
 
 @media (max-width: 1200px) {
@@ -794,7 +794,7 @@ footer div h2 span {
   }
 
   .coffee-content a::after {
-    content: url("images/coffee-cup.svg");
+    content: url("../images/coffee-cup.svg");
     position: absolute;
     top: 2px;
     right: 63px;

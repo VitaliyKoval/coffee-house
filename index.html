@@ -1,279 +1,326 @@
 <!DOCTYPE html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
-    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon" />
     <title>coffee-house</title>
-</head>
+  </head>
 
-<body>
+  <body>
     <div class="container">
-        <header>
+      <header>
+        <div>
+          <a href="index.html" class="logo"
+            ><img src="images/logo.svg" alt="logo"
+          /></a>
+          <nav class="menu">
+            <ul>
+              <li class="menu-item">
+                <a href="#favorite-coffee">Favorite coffee</a>
+              </li>
+              <li class="menu-item"><a href="#about">About</a></li>
+              <li class="menu-item"><a href="#mobile-app">Mobile app</a></li>
+              <li class="menu-item"><a href="#contact-us">Contact us</a></li>
+            </ul>
+          </nav>
+          <a class="link-menu" href="pages/coffee.html">Menu<span></span></a>
+          <button class="menu-toggle"></button>
+        </div>
+
+        <nav class="menu-hide">
+          <ul>
+            <li class="menu-item">
+              <a href="#favorite-coffee">Favorite coffee</a>
+            </li>
+            <li class="menu-item"><a href="#about">About</a></li>
+            <li class="menu-item"><a href="#mobile-app">Mobile app</a></li>
+            <li class="menu-item"><a href="#contact-us">Contact us</a></li>
+            <li class="menu-item">
+              <a class="link-menu" href="pages/coffee.html"
+                >Menu<span></span
+              ></a>
+            </li>
+          </ul>
+        </nav>
+      </header>
+      <main>
+        <section class="premium-coffee">
+          <div class="coffee-content">
+            <h1><span>Enjoy</span> premium coffee at our charming cafe</h1>
+            <p>
+              With its inviting atmosphere and delicious coffee options, the
+              Coffee House Resource is a popular destination for coffee lovers
+              and those seeking a warm and inviting space to enjoy their
+              favorite beverage.
+            </p>
+            <a href="pages/coffee.html"><span>Menu</span></a>
+          </div>
+          <video autoplay muted loop>
+            <source src="images/video.mp4" type="video/mp4" />
+          </video>
+        </section>
+
+        <section class="favorite-coffee" id="favorite-coffee">
+          <h2>Choose your <span>favorite</span> coffee</h2>
+          <div class="slider-coffee">
+            <div class="arrow-left"></div>
+            <div class="container-slider">
+              <div class="slider">
+                <img
+                  class="coffee-img"
+                  src="images/coffee-slider-1.png"
+                  alt="coffee"
+                />
+                <h3>S'mores Frappuccino</h3>
+                <p>
+                  This new drink takes an espresso and mixes it with brown sugar
+                  and cinnamon before being topped with oat milk.
+                </p>
+                <span>$5.50</span>
+              </div>
+              <div class="slider">
+                <img
+                  class="coffee-img"
+                  src="images/coffee-slider-2.png"
+                  alt="coffee"
+                />
+                <h3>Latte macchiato</h3>
+                <p>Espresso with frothed milk and chocolate.</p>
+                <span>$5.50</span>
+              </div>
+              <div class="slider">
+                <img
+                  class="coffee-img"
+                  src="images/coffee-slider-3.png"
+                  alt="coffee"
+                />
+                <h3>Ice cappuccino</h3>
+                <p>
+                  Cappuccino with soft thick foam in summer version with ice.
+                </p>
+                <span>$5.00</span>
+              </div>
+            </div>
+            <div class="arrow-right"></div>
+          </div>
+          <div class="controls">
+            <div class="checked"></div>
+            <div></div>
+            <div></div>
+          </div>
+        </section>
+
+        <section class="about" id="about">
+          <h2>
+            Resource is <span>the perfect and cozy place</span> where you can
+            enjoy a variety of hot beverages, relax, catch up with friends, or
+            get some work done.
+          </h2>
+          <div class="coffee-pics">
             <div>
-                <a href="index.html" class="logo"><img src="images/logo.svg" alt="logo"></a>
-                <nav class="menu">
-                    <ul>
-                        <li class="menu-item"><a href="#favorite-coffee">Favorite coffee</a></li>
-                        <li class="menu-item"><a href="#about">About</a></li>
-                        <li class="menu-item"><a href="#mobile-app">Mobile app</a></li>
-                        <li class="menu-item"><a href="#contact-us">Contact us</a></li>
-                    </ul>
-                </nav>
-                <a class="link-menu" href="coffee.html">Menu<span></span></a>
-                <button class="menu-toggle"></button>
+              <div class="pic1"></div>
+              <div class="pic2"></div>
             </div>
-
-            <nav class="menu-hide">
-                <ul>
-                    <li class="menu-item"><a href="#favorite-coffee">Favorite coffee</a></li>
-                    <li class="menu-item"><a href="#about">About</a></li>
-                    <li class="menu-item"><a href="#mobile-app">Mobile app</a></li>
-                    <li class="menu-item"><a href="#contact-us">Contact us</a></li>
-                    <li class="menu-item"><a class="link-menu" href="coffee.html">Menu<span></span></a></li>
-                </ul>
-            </nav>
-        </header>
-        <main>
-            <section class="premium-coffee">
-
-                <div class="coffee-content">
-                    <h1><span>Enjoy</span> premium coffee at our charming cafe</h1>
-                    <p>With its inviting atmosphere and delicious coffee options, the Coffee House Resource is a popular
-                        destination for coffee
-                        lovers and those seeking a warm and inviting space to enjoy their favorite beverage.</p>
-                    <a href="coffee.html"><span>Menu</span></a>
-                </div>
-                <video autoplay muted loop>
-                    <source src="images/video.mp4" type="video/mp4">
-                </video>
-            </section>
-
-            <section class="favorite-coffee" id="favorite-coffee">
-                <h2>Choose your <span>favorite</span> coffee</h2>
-                <div class="slider-coffee">
-                    <div class="arrow-left"></div>
-                    <div class="container-slider">
-                        <div class="slider">
-                            <img class="coffee-img" src="images/coffee-slider-1.png" alt="coffee">
-                            <h3>S'mores Frappuccino</h3>
-                            <p>This new drink takes an espresso and mixes it with brown sugar and cinnamon before
-                                being
-                                topped with
-                                oat milk.</p>
-                            <span>$5.50</span>
-                        </div>
-                        <div class="slider">
-                            <img class="coffee-img" src="images/coffee-slider-2.png" alt="coffee">
-                            <h3>Latte macchiato</h3>
-                            <p>Espresso with frothed milk and chocolate.</p>
-                            <span>$5.50</span>
-                        </div>
-                        <div class="slider">
-                            <img class="coffee-img" src="images/coffee-slider-3.png" alt="coffee">
-                            <h3>Ice cappuccino</h3>
-                            <p>Cappuccino with soft thick foam in summer version with ice.</p>
-                            <span>$5.00</span>
-                        </div>
-                    </div>
-                    <div class="arrow-right"></div>
-                </div>
-                <div class="controls">
-                    <div class="checked"></div>
-                    <div></div>
-                    <div></div>
-                </div>
-            </section>
-
-            <section class="about" id="about">
-                <h2>Resource is <span>the perfect and cozy place</span> where you can enjoy a variety of hot beverages,
-                    relax, catch up
-                    with friends, or
-                    get some work done.</h2>
-                <div class="coffee-pics">
-                    <div>
-                        <div class="pic1"></div>
-                        <div class="pic2"></div>
-                    </div>
-                    <div>
-                        <div class="pic3"></div>
-                        <div class="pic4"></div>
-                    </div>
-                </div>
-            </section>
-
-            <section class="mobile-app" id="mobile-app">
-                <div class="download">
-                    <h2><span>Download</span> our apps to start ordering</h2>
-                    <p>Download the Resource app today and experience the comfort of ordering your favorite coffee from
-                        wherever you are</p>
-                    <div>
-                        <a class="btn-app-store" href="#"></a>
-                        <a class="btn-google-play" href="#"></a>
-                    </div>
-                </div>
-                <img src="images/mobile-screens.png" alt="mobile screens">
-            </section>
-        </main>
-        <footer id="contact-us">
             <div>
-                <h2>Sip, Savor, Smile. <span>It's coffee time!</span></h2>
-                <div class="social-media">
-                    <a class="twitter" href="https://twitter.com/"></a>
-                    <a class="instagram" href="https://www.instagram.com/"></a>
-                    <a class="facebook" href="https://uk-ua.facebook.com/"></a>
-                </div>
+              <div class="pic3"></div>
+              <div class="pic4"></div>
             </div>
-            <div class="contacts">
-                <h3>Contact us</h3>
-                <a href="https://www.google.com/maps?q=latitude,longitude" target="_blank">8558 Green Rd., LA</a>
-                <a href="tel:+16035550123">+1 (603) 555-0123</a>
-                <p>Mon-Sat: 9:00 AM - 23:00 PM</p>
+          </div>
+        </section>
+
+        <section class="mobile-app" id="mobile-app">
+          <div class="download">
+            <h2><span>Download</span> our apps to start ordering</h2>
+            <p>
+              Download the Resource app today and experience the comfort of
+              ordering your favorite coffee from wherever you are
+            </p>
+            <div>
+              <a class="btn-app-store" href="#"></a>
+              <a class="btn-google-play" href="#"></a>
             </div>
-        </footer>
+          </div>
+          <img src="images/mobile-screens.png" alt="mobile screens" />
+        </section>
+      </main>
+      <footer id="contact-us">
+        <div>
+          <h2>Sip, Savor, Smile. <span>It's coffee time!</span></h2>
+          <div class="social-media">
+            <a class="twitter" href="https://twitter.com/"></a>
+            <a class="instagram" href="https://www.instagram.com/"></a>
+            <a class="facebook" href="https://uk-ua.facebook.com/"></a>
+          </div>
+        </div>
+        <div class="contacts">
+          <h3>Contact us</h3>
+          <a
+            href="https://www.google.com/maps?q=latitude,longitude"
+            target="_blank"
+            >8558 Green Rd., LA</a
+          >
+          <a href="tel:+16035550123">+1 (603) 555-0123</a>
+          <p>Mon-Sat: 9:00 AM - 23:00 PM</p>
+        </div>
+      </footer>
     </div>
 
     <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const menuToggle = document.querySelector(".menu-toggle");
+        const menu = document.querySelector(".menu-hide");
 
-        document.addEventListener("DOMContentLoaded", function () {
-            const menuToggle = document.querySelector('.menu-toggle');
-            const menu = document.querySelector('.menu-hide');
-
-            menuToggle.addEventListener('click', function () {
-                menu.classList.toggle('show');
-                menuToggle.classList.toggle('cancel');
-            });
-
-            let links = document.querySelectorAll('.menu-hide ul li');
-            for (let link of links) {
-                link.addEventListener("click", function () {
-                    menu.classList.toggle('show');
-                    menuToggle.classList.toggle('cancel');
-                });
-            }
-
-            const slides = document.querySelectorAll(".slider");
-            const controls = document.querySelectorAll(".controls div");
-            const totalSlides = slides.length;
-            let currentIndex = 0;
-
-            function showSlider(index) {
-                slides.forEach((slider) => (slider.style.transform = `translateX(${-index * 100}%)`));
-                controls.forEach((control, i) => {
-                    if (i === index) {
-                        control.classList.add('checked');
-                    } else {
-                        control.classList.remove('checked');
-                    }
-                })
-            }
-
-            document.querySelector(".arrow-left").addEventListener("click", function () {
-                if (--currentIndex < 0) {
-                    currentIndex = totalSlides - 1;
-                }
-                showSlider(currentIndex);
-            });
-
-            document.querySelector(".arrow-right").addEventListener("click", function () {
-                if (++currentIndex >= totalSlides) {
-                    currentIndex = 0;
-                }
-                showSlider(currentIndex);
-            });
-
-            document.addEventListener('keydown', function () {
-                switch (event.key) {
-                    case 'ArrowLeft':
-                        if (--currentIndex < 0) {
-                            currentIndex = totalSlides - 1;
-                        }
-                        showSlider(currentIndex);
-                        break;
-                    case 'ArrowRight':
-                        if (++currentIndex >= totalSlides) {
-                            currentIndex = 0;
-                        }
-                        showSlider(currentIndex);
-                        break;
-                }
-            });
-
-            let el = document.querySelector('.container-slider');
-
-            ontouch(el, function (evt, dir, phase, swipetype, distance) {
-                if (swipetype === "left") {
-                    if (++currentIndex >= totalSlides) {
-                        currentIndex = 0;
-                    }
-                    showSlider(currentIndex);
-                }
-
-                if (swipetype === "right") {
-                    if (--currentIndex < 0) {
-                        currentIndex = totalSlides - 1;
-                    }
-                    showSlider(currentIndex);
-                }
-            });
+        menuToggle.addEventListener("click", function () {
+          menu.classList.toggle("show");
+          menuToggle.classList.toggle("cancel");
         });
 
-        function ontouch(el, callback) {
-            let targetTouch = el,
-                dir,
-                swipeType,
-                startX,
-                startY,
-                distX,
-                distY,
-                minDistanse = 100,
-                forSwipe = 50,
-                allowedTime = 1000,
-                elapsedTime,
-                startTime,
-                mouseisdown = false,
-                handletouch = callback;
-
-            targetTouch.addEventListener('touchstart', (e) => {
-                let touchobj = e.changedTouches[0];
-                dir = 'none',
-                    swipeType = 'none',
-                    dist = 0,
-                    startX = touchobj.pageX,
-                    startY = touchobj.pageY,
-                    startTime = new Date().getTime(),
-                    handletouch(e, 'none', 'start', swipeType, 0)
-            });
-
-            targetTouch.addEventListener('touchmove', function (e) {
-                let touchobj = e.changedTouches[0];
-                distX = touchobj.pageX - startX;
-                distY = touchobj.pageY - startY;
-                if (Math.abs(distX) > Math.abs(distY)) {
-                    dir = (distX < 0) ? 'left' : 'right';
-                    handletouch(e, dir, 'move', swipeType, distX);
-                }
-            });
-
-            targetTouch.addEventListener('touchend', (e) => {
-                let touchobj = e.changedTouches[0];
-                elapsedTime = new Date().getTime() - startTime
-                if (elapsedTime <= allowedTime) {
-                    if (Math.abs(distX) >= forSwipe && Math.abs(distY) <= minDistanse) {
-                        swipeType = dir
-                    }
-                    else if (Math.abs(distY) >= forSwipe && Math.abs(distX) <= minDistanse) {
-                        swipeType = dir
-                    }
-                }
-                handletouch(e, dir, 'end', swipeType, (dir == 'left' || dir == 'right') ? distX : distY);
-            });
+        let links = document.querySelectorAll(".menu-hide ul li");
+        for (let link of links) {
+          link.addEventListener("click", function () {
+            menu.classList.toggle("show");
+            menuToggle.classList.toggle("cancel");
+          });
         }
 
-    </script>
-</body>
+        const slides = document.querySelectorAll(".slider");
+        const controls = document.querySelectorAll(".controls div");
+        const totalSlides = slides.length;
+        let currentIndex = 0;
 
+        function showSlider(index) {
+          slides.forEach(
+            (slider) =>
+              (slider.style.transform = `translateX(${-index * 100}%)`)
+          );
+          controls.forEach((control, i) => {
+            if (i === index) {
+              control.classList.add("checked");
+            } else {
+              control.classList.remove("checked");
+            }
+          });
+        }
+
+        document
+          .querySelector(".arrow-left")
+          .addEventListener("click", function () {
+            if (--currentIndex < 0) {
+              currentIndex = totalSlides - 1;
+            }
+            showSlider(currentIndex);
+          });
+
+        document
+          .querySelector(".arrow-right")
+          .addEventListener("click", function () {
+            if (++currentIndex >= totalSlides) {
+              currentIndex = 0;
+            }
+            showSlider(currentIndex);
+          });
+
+        document.addEventListener("keydown", function () {
+          switch (event.key) {
+            case "ArrowLeft":
+              if (--currentIndex < 0) {
+                currentIndex = totalSlides - 1;
+              }
+              showSlider(currentIndex);
+              break;
+            case "ArrowRight":
+              if (++currentIndex >= totalSlides) {
+                currentIndex = 0;
+              }
+              showSlider(currentIndex);
+              break;
+          }
+        });
+
+        let el = document.querySelector(".container-slider");
+
+        ontouch(el, function (evt, dir, phase, swipetype, distance) {
+          if (swipetype === "left") {
+            if (++currentIndex >= totalSlides) {
+              currentIndex = 0;
+            }
+            showSlider(currentIndex);
+          }
+
+          if (swipetype === "right") {
+            if (--currentIndex < 0) {
+              currentIndex = totalSlides - 1;
+            }
+            showSlider(currentIndex);
+          }
+        });
+      });
+
+      function ontouch(el, callback) {
+        let targetTouch = el,
+          dir,
+          swipeType,
+          startX,
+          startY,
+          distX,
+          distY,
+          minDistanse = 100,
+          forSwipe = 50,
+          allowedTime = 1000,
+          elapsedTime,
+          startTime,
+          mouseisdown = false,
+          handletouch = callback;
+
+        targetTouch.addEventListener("touchstart", (e) => {
+          let touchobj = e.changedTouches[0];
+          (dir = "none"),
+            (swipeType = "none"),
+            (dist = 0),
+            (startX = touchobj.pageX),
+            (startY = touchobj.pageY),
+            (startTime = new Date().getTime()),
+            handletouch(e, "none", "start", swipeType, 0);
+        });
+
+        targetTouch.addEventListener("touchmove", function (e) {
+          let touchobj = e.changedTouches[0];
+          distX = touchobj.pageX - startX;
+          distY = touchobj.pageY - startY;
+          if (Math.abs(distX) > Math.abs(distY)) {
+            dir = distX < 0 ? "left" : "right";
+            handletouch(e, dir, "move", swipeType, distX);
+          }
+        });
+
+        targetTouch.addEventListener("touchend", (e) => {
+          let touchobj = e.changedTouches[0];
+          elapsedTime = new Date().getTime() - startTime;
+          if (elapsedTime <= allowedTime) {
+            if (Math.abs(distX) >= forSwipe && Math.abs(distY) <= minDistanse) {
+              swipeType = dir;
+            } else if (
+              Math.abs(distY) >= forSwipe &&
+              Math.abs(distX) <= minDistanse
+            ) {
+              swipeType = dir;
+            }
+          }
+          handletouch(
+            e,
+            dir,
+            "end",
+            swipeType,
+            dir == "left" || dir == "right" ? distX : distY
+          );
+        });
+      }
+    </script>
+  </body>
 </html>
